@@ -1,0 +1,51 @@
+.reveal {
+  opacity: 0;
+  transform: translateY(36px);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.slide-left {
+  transform: translateX(-30px);
+}
+
+.slide-right {
+  transform: translateX(30px);
+}
+
+.scale-up {
+  transform: scale(0.96);
+}
+
+.floating {
+  animation: floating 5s ease-in-out infinite;
+}
+
+@keyframes floating {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes pulseGlow {
+  0%,
+  100% {
+    box-shadow: 0 0 0 rgba(56, 189, 248, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(56, 189, 248, 0.22);
+  }
+}
+
+.hero-card,
+.floating-whatsapp,
+.back-to-top {
+  animation: pulseGlow 4s infinite;
+}
